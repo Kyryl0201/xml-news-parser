@@ -1,0 +1,50 @@
+Новость 1
+Заголовок: Bayesian illumination: Inference and quality-diversity accelerate generative molecular models, by Jonas Verhellen
+Ссылка: https://scipost.org/SciPostChem.4.1.001
+Текст: SciPost Chem. 4, 001 (2025)
+--------------------------------------------------
+Новость 2
+Заголовок: Conditional generative models for sampling and phase transition indication in spin systems, by Japneet Singh, Mathias S. Scheurer, Vipul Arora
+Ссылка: https://scipost.org/SciPostPhys.11.2.043
+Текст: SciPost Phys. 11, 043 (2021)
+--------------------------------------------------
+Новость 3
+Заголовок: Symmetry meets AI, by Gabriela Barenboim, Johannes Hirn, Veronica Sanz
+Ссылка: https://scipost.org/SciPostPhys.11.1.014
+Текст: SciPost Phys. 11, 014 (2021)
+--------------------------------------------------
+Новость 4
+Заголовок: Machine learning and quantum devices, by Florian Marquardt
+Ссылка: https://scipost.org/SciPostPhysLectNotes.29
+Текст: SciPost Phys. Lect. Notes 29 (2021)
+--------------------------------------------------
+Новость 5
+Заголовок: Supervised learning of few dirty bosons with variable particle number, by Pere Mujal, Àlex Martínez Miguel, Artur Polls, Bruno Juliá-Díaz, Sebastiano Pilati
+Ссылка: https://scipost.org/SciPostPhys.10.3.073
+Текст: SciPost Phys. 10, 073 (2021)
+--------------------------------------------------
+Новость 6
+Заголовок: Improved neural network Monte Carlo simulation, by I-Kai Chen, Matthew D. Klimek, Maxim Perelstein
+Ссылка: https://scipost.org/SciPostPhys.10.1.023
+Текст: SciPost Phys. 10, 023 (2021)
+--------------------------------------------------
+Новость 7
+Заголовок: Neural network-based approach to phase space integration, by Matthew D. Klimek, Maxim Perelstein
+Ссылка: https://scipost.org/SciPostPhys.9.4.053
+Текст: SciPost Phys. 9, 053 (2020)
+--------------------------------------------------
+Новость 8
+Заголовок: Detecting nematic order in STM/STS data with artificial intelligence, by Jeremy B. Goetz, Yi Zhang, Michael J. Lawler
+Ссылка: https://scipost.org/SciPostPhys.8.6.087
+Текст: SciPost Phys. 8, 087 (2020)
+--------------------------------------------------
+Новость 9
+Заголовок: From complex to simple : hierarchical free-energy landscape renormalized in deep neural networks, by Hajime Yoshino
+Ссылка: https://scipost.org/SciPostPhysCore.2.2.005
+Текст: SciPost Phys. Core 2, 005 (2020)
+--------------------------------------------------
+Новость 10
+Заголовок: Deep-learning jets with uncertainties and more, by Sven Bollweg, Manuel Haussmann, Gregor Kasieczka, Michel Luchmann, Tilman Plehn, Jennifer Thompson
+Ссылка: https://scipost.org/SciPostPhys.8.1.006
+Текст: SciPost Phys. 8, 006 (2020)
+--------------------------------------------------
